@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research &ndash; Ingvild L. Skarpeid</title>
-  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 
@@ -58,19 +58,19 @@
         <div class="paper-links">
           <button class="pill-btn" onclick="toggleAbstract('abs-repro', this)">Abstract</button>
           <a href="https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf" class="pill-btn" target="_blank">Discussion Paper</a>
+          <button class="pill-btn" aria-expanded="false" onclick="toggleReplication('team-replication', this)">Team Replication</button>
         </div>
 
-        <div class="paper-nested">
-          <div class="paper-nested-label">Team replication (May 2025)</div>
+        <div class="paper-nested" id="team-replication">
+          <div class="paper-nested-label">Working paper (May 2025)</div>
           <div class="paper-headline">
             <span class="paper-title">A Comment on &ldquo;Information Aggregation Under Ambiguity: Theory and Experimental Evidence&rdquo;</span>
             <br><span class="paper-authors">with Lior Bakalo, <a href="https://sites.google.com/view/floradrucker/home" target="_blank">Fl&oacute;ra Drucker</a>, Mostafa Goudarzi, and <a href="https://justinvalasek.com/" target="_blank">Justin Valasek</a></span>
           </div>
-          <div class="paper-abstract" id="abs-comment">
+          <div class="paper-abstract open" id="abs-comment">
             Galanis et al. (2024) report on the results of a laboratory experiment designed to test the theoretical predictions of a model they develop that analyzes information aggregation in dynamic trading among traders who have imprecise beliefs and are averse to ambiguity. Their experiment focuses on testing the predicted differences in a 2x2x2 design that varied the market type (ambiguity/no ambiguity), the security type (separable/strongly separable), and the initial price of the security (0 or 50). The authors test six experimental hypotheses regarding the variation in information aggregation across treatments, focusing on the relative performance of separable and strongly separable securities. The authors highlight two findings that suggest that strongly separable securities improve information aggregation in markets with ambiguity. In our replication analysis, we first perform a computational reproduction of the authors&rsquo; experimental results using our own code, and replicate their results. Second, we perform several robustness reproductions: clustering the data at the individual level, accounting for learning effects within and between rounds, and testing for treatment effects at the treatment level (instead of at the level of the randomly drawn state). We replicate the original results when accounting for clustering and learning effects, but we fail to replicate the main results when testing for treatment effects at the treatment level.
           </div>
           <div class="paper-links">
-            <button class="pill-btn" onclick="toggleAbstract('abs-comment', this)">Abstract</button>
             <a href="../files/Bakalo_Replication.pdf" class="pill-btn" target="_blank">Replication report</a>
           </div>
         </div>
@@ -155,6 +155,10 @@
   </footer>
 
   <script>
+    function toggleReplication(id, btn) {
+      var open = document.getElementById(id).classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    }
     function toggleAbstract(id, btn) {
       var el = document.getElementById(id);
       el.classList.toggle('open');
