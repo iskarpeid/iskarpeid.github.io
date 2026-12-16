@@ -64,10 +64,17 @@
 
       <div class="paper-card">
         <div class="paper-headline">
-          <span class="paper-title">Reproducible and Robust by Design: The Reproducibility and Robustness of Social Science Research by Method and Field</span>
+          <span class="paper-title">Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles</span>
           <span class="paper-authors"> (with Cook, Mikola, Aparicio, Fiala, Abdul Baki et al.)</span>
         </div>
-        <div class="paper-venue">Working paper (November 2026). Paper available on request.</div>
+        <div class="paper-venue">I4R Discussion Paper No. 364 (December 2026)</div>
+        <div class="paper-abstract" id="abs-repro">
+          The use of causal identification methods has increased rapidly in recent years in response to a credibility crisis. Despite their importance, little is known about the extent to which the different causal identification methods, particularly those employing randomization, yield credible findings in applied research. This paper documents the reproducibility and robustness of economic and political science research by method and field for 274 published articles. We find that 89% of articles recently published in leading journals are computationally reproducible and that 32% contain a coding error or research inconsistency. Across articles, an average of 70% of originally statistically significant results remain statistically significant when subjected to reasonable alternative research choices. We find substantial variation across fields and identification methods; methods employing randomization exhibit greater robustness than quasi-experimental methods (p = 0.007), with robustness rates ranging from 77% to 89% for experimental methods compared to 66% to 76% for quasi-experimental methods. Using a many-analysts approach, we corroborate this finding and also find that, in our sample, research in quantitative and public economics is relatively more robust than research in macroeconomics, economic history, and development economics. Finally, 249 expert forecasters systematically underestimated the reproducibility of published research, overestimated the presence of coding errors, and forecast (correctly) the greater robustness of methods employing randomization.
+        </div>
+        <div class="paper-links">
+          <button class="pill-btn" onclick="toggleAbstract('abs-repro', this)">Abstract</button>
+          <a href="https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf" class="pill-btn" target="_blank">Discussion Paper</a>
+        </div>
       </div>
 
       <div class="paper-card">
@@ -75,7 +82,7 @@
           <span class="paper-title">A Comment on &ldquo;Information Aggregation Under Ambiguity: Theory and Experimental Evidence&rdquo;</span>
           <span class="paper-authors"> (with Lior Bakalo, Fl&oacute;ra Drucker, Mostafa Goudarzi, and Justin Valasek)</span>
         </div>
-        <div class="paper-venue">Working paper (May 2025). One of the replications included in <em>Reproducible and Robust by Design</em>.</div>
+        <div class="paper-venue">Working paper (May 2025). One of the replications included in <em>Reproducibility, Robustness, and Randomization</em>.</div>
         <div class="paper-abstract" id="abs-comment">
           Galanis et al. (2024) report on the results of a laboratory experiment designed to test the theoretical predictions of a model they develop that analyzes information aggregation in dynamic trading among traders who have imprecise beliefs and are averse to ambiguity. Their experiment focuses on testing the predicted differences in a 2x2x2 design that varied the market type (ambiguity/no ambiguity), the security type (separable/strongly separable), and the initial price of the security (0 or 50). The authors test six experimental hypotheses regarding the variation in information aggregation across treatments, focusing on the relative performance of separable and strongly separable securities. The authors highlight two findings that suggest that strongly separable securities improve information aggregation in markets with ambiguity. In our replication analysis, we first perform a computational reproduction of the authors&rsquo; experimental results using our own code, and replicate their results. Second, we perform several robustness reproductions: clustering the data at the individual level, accounting for learning effects within and between rounds, and testing for treatment effects at the treatment level (instead of at the level of the randomly drawn state). We replicate the original results when accounting for clustering and learning effects, but we fail to replicate the main results when testing for treatment effects at the treatment level.
         </div>
