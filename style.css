@@ -54,7 +54,7 @@ nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 .section-heading:first-child { margin-top: 0; }
 .paper-card { padding: 14px 0 18px; border-bottom: 1px solid #eee; }
 .paper-title { font-weight: 600; }
-.paper-authors { color: var(--muted); }
+.paper-authors { display: block; color: var(--muted); }
 .paper-venue { font-size: .92rem; color: var(--muted); margin-top: 2px; }
 .paper-abstract {
   display: none; margin-top: 10px; font-size: .94rem; color: #444;
